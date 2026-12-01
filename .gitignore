@@ -1,0 +1,6 @@
+.env
+secrets/
+backups/
+.deploy-*
+__pycache__/
+*.log
